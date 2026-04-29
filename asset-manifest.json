@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/CS344-Portfolio-JamminPears/static/css/main.84465577.css",
+    "main.js": "/CS344-Portfolio-JamminPears/static/js/main.0ced19f0.js",
+    "static/media/ProfilePicture.jpg": "/CS344-Portfolio-JamminPears/static/media/ProfilePicture.60705a3e7c7f241d3670.jpg",
+    "index.html": "/CS344-Portfolio-JamminPears/index.html",
+    "main.84465577.css.map": "/CS344-Portfolio-JamminPears/static/css/main.84465577.css.map",
+    "main.0ced19f0.js.map": "/CS344-Portfolio-JamminPears/static/js/main.0ced19f0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.84465577.css",
+    "static/js/main.0ced19f0.js"
+  ]
+}
